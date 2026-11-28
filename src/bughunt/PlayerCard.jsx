@@ -40,7 +40,7 @@ function addBadge() {
       <div className="mt-3 flex gap-2">
         <button
           type="button"
-          onClick={giveBonus}
+          onClick={giveBonus()}
           className="cursor-pointer rounded-lg bg-amber-500 px-3 py-1 font-semibold text-white"
         >
           Bonus +5 XP
